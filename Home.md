@@ -15,7 +15,6 @@ Welcome to the final-03-sub5 wiki!
       }
     })();
   }, []);
-  */
   // if (accessToken){}
 ```
 
