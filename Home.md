@@ -18,3 +18,40 @@ Welcome to the final-03-sub5 wiki!
   */
   // if (accessToken){}
 ```
+
+## 타입 정의
+```
+
+export interface FileUploadRes {
+  ok: 1;
+  item: {
+    name: string;
+    path: string;
+  }[];
+}
+
+
+// ===== 타입 =====
+export interface User {
+  _id: number;
+  email: string;
+  name: string;
+  phone: string;
+  image?: string;
+  token?: {
+    accessToken: string;
+    refreshToken: string;
+  };
+}
+
+export interface UserInfoRes {
+  ok: 1;
+  item: User;
+}
+
+export interface ErrorRes {
+  ok: 0;
+  message: string;
+}
+
+```
