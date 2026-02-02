@@ -4,7 +4,7 @@ Welcome to the final-03-sub5 wiki!
 ```
   //TODO 로그인 체크 함수
   const [accessToken, setAccessToken] = useState("");
-  const [user, setUser] = useState<User | null>(null); // ✅ 추가
+  const [user, setUser] = useState<User | null>(null); 
 
   // 로그인 → 토큰 확보
   useEffect(() => {
@@ -30,8 +30,6 @@ export interface FileUploadRes {
   }[];
 }
 
-
-// ===== 타입 =====
 export interface User {
   _id: number;
   email: string;
