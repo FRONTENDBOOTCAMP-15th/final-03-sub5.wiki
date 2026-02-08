@@ -5,20 +5,20 @@
 
 ---
 
-## Quick Links
+## 빠른 링크
 
-| 카테고리 | 링크 |
-|---------|------|
-| Daily Scrum | [[데일리 스크럼]] |
-| 이슈 관리 | [[이슈 관리]] |
-| 기술 결정 | [[기술 결정]] |
-| 회고 | [[회고]] |
+| 카테고리 | 바로가기 |
+|---------|---------|
+| 데일리 스크럼 | [[Daily-Scrum]] |
+| 이슈 관리 | [[Issue-Tracking]] |
+| 기술 결정 | [[Technical-Decisions]] |
+| 회고 | [[Retrospective]] |
 
 ---
 
 ## 프로젝트 현황
 
-### Sprint Progress
+### 스프린트 진행률
 
 Week 1: ████████████████████ 100% (프로젝트 설정)
 Week 2: ████████████████████ 100% (디자인 & 문서화)
@@ -34,7 +34,7 @@ Week 4: ██████████████░░░░░░  70% (기�
 
 ---
 
-## Team Members
+## 팀원 구성
 
 | 역할 | 이름 | 담당 영역 |
 |------|------|-----------|
@@ -46,27 +46,35 @@ Week 4: ██████████████░░░░░░  70% (기�
 
 ---
 
-## Tech Stack
+## 기술 스택
 
-**Frontend**  
+**프론트엔드**  
 Next.js 15 | TypeScript | Tailwind CSS 4 | Zustand
 
-**Backend & Tools**  
+**백엔드 & 도구**  
 MongoDB Atlas | Vercel | Bruno API Client
 
 ---
 
 ## 배포 정보
 
-- **Production**: https://running8-crew8.vercel.app/
-- **Repository**: https://github.com/FRONTENDBOOTCAMP-15th/final-03-sub5
-- **API Server**: https://fesp-api.koyeb.app/market
+- **배포 사이트**: https://running8-crew8.vercel.app/
+- **깃허브**: https://github.com/FRONTENDBOOTCAMP-15th/final-03-sub5
+- **API 서버**: https://fesp-api.koyeb.app/market
+
+---
+
+## 최종 발표
+
+**일시**: 2026년 2월 13일 (목)  
+**시간**: 팀당 25분 (발표 20분 + Q&A 5분)  
+**목표**: 우수팀 시상 (50만원)
 
 ---
 
 ## 주차별 상세 기록
 
-- [[Week-1-Setup|Week 1: 프로젝트 설정]]
-- [[Week-2-Design|Week 2: 디자인 & 문서화]]
-- [[Week-3-Markup|Week 3: 마크업]]
-- [[Week-4-Development|Week 4: 기능 구현]]
+- [[Week-1-Setup|1주차: 프로젝트 설정]]
+- [[Week-2-Design|2주차: 디자인 & 문서화]]
+- [[Week-3-Markup|3주차: 마크업]]
+- [[Week-4-Development|4주차: 기능 구현]]
