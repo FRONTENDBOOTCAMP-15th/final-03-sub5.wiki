@@ -160,8 +160,3 @@ Secondary 컬러: #FF6B6B
 - 2차 배포
 
 ---
-
-## Related Pages
-- [[Week-2-Design|← Week 2]]
-- [[Daily-Scrum|← 목록]]
-- [[Week-4-Development|Week 4 →]]
