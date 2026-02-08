@@ -14,7 +14,7 @@
 | 기술 결정 | [[Technical-Decisions]] |
 | 회고 | [[Retrospective]] |
 
----
+
 ---
 
 ## 데일리 스크럼 달력
