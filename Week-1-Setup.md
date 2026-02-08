@@ -150,5 +150,5 @@ src/
 ---
 
 ## Related Pages
-- [[Daily-Scrum|← 목록으로]]
-- [[Week-2-Design|2주차 →]]
+- [[Daily-Scrum]]
+- [[Week-2-Design]]
