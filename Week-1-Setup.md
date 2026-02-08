@@ -150,6 +150,5 @@ src/
 ---
 
 ## Related Pages
-- [[Daily-Scrum|← Daily Scrum 목록]]
-- [[Week-2-Design|Week 2: 디자인 →]]
-- [[Project-Overview|프로젝트 개요]]
+- [[Daily-Scrum|← 목록으로]]
+- [[Week-2-Design|2주차 →]]
