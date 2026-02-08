@@ -21,3 +21,48 @@
 ## 📊 프로젝트 현황
 
 ### 🔥 Sprint Progress
+```
+Week 1: ████████████████████ 100% (프로젝트 설정)
+Week 2: ████████████████████ 100% (디자인 & 문서화)
+Week 3: ████████████████████ 100% (마크업)
+Week 4: ██████████████░░░░░░  70% (기능 구현 중)
+```
+
+### ✅ 주요 성과
+- ✅ 로그인/회원가입 (90%)
+- ✅ 기록 관리 CRUD (80%)
+- 🔄 목표 설정 시스템 (70%)
+- 🔄 프로필 관리 (70%)
+- 🔄 날씨 API 연동 (50%)
+
+---
+
+## 👥 Team Members
+
+| 역할 | 이름 | 담당 영역 | GitHub |
+|------|------|-----------|--------|
+| 🎨 PM | 박한섭 | 기록 관리, 통합 | [@LionSeopBong](https://github.com/LionSeopBong) |
+| 💻 PL | 방명규 | 날씨, 헤더/네비바 | [@mkba6thid](https://github.com/mkba6thid) |
+| 📝 서기 | 유홍상 | 로그인, 회원가입, 홈 | [@yuhong4163](https://github.com/yuhong4163) |
+| 🎨 디자인 | 오지아 | 프로필, 게시판 | [@jia_oh](https://github.com/jia_oh) |
+| 💻 개발 | 류혜진 | 목표 설정 시스템 | [@gaeul0731](https://github.com/gaeul0731) |
+
+---
+
+## 🛠 Tech Stack
+
+**Frontend**  
+`Next.js 15` `TypeScript` `Tailwind CSS 4` `Zustand`
+
+**Backend & Tools**  
+`MongoDB Atlas` `Vercel` `Bruno API Client`
+
+---
+
+## 📱 배포 정보
+
+- **Production**: https://running8-crew8.vercel.app/
+- **Repository**: https://github.com/FRONTENDBOOTCAMP-15th/final-03-sub5
+- **API Server**: https://fesp-api.koyeb.app/market
+
+---
