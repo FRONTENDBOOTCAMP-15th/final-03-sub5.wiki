@@ -11,7 +11,7 @@
 ##  빠른 링크
 
 - [[Daily-Scrum|📅 데일리 스크럼]]
-- [[Week-1-Setup|1주차: 프로젝트 설정]]
+- [[Week 1 Setup|1주차: 프로젝트 설정]]
 - [[Week-2-Design|2주차: 디자인 & 문서화]]
 - [[Week-3-Markup|3주차: 마크업]]
 - [[Week-4-Development|4주차: 기능 구현]]
