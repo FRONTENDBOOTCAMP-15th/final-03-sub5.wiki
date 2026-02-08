@@ -55,8 +55,7 @@ Week 4: ██████████████░░░░░░  70% (기�
 `Next.js 15` `TypeScript` `Tailwind CSS 4` `Zustand`
 
 **Backend & Tools**  
-`MongoDB Atlas` `Vercel` `Bruno API Client`
-
+ `Vercel` `Bruno API Client`
 ---
 
 ## 📱 배포 정보
