@@ -11,7 +11,7 @@
 |---------|------|
 | 📊 프로젝트 개요 | [[Project-Overview]] |
 | 🎯 스프린트 계획 | [[Sprint-Planning]] |
-| 📅 Daily Scrum | [[Daily-Scrum]] |
+| 📅 Daily Scrum | [[데일리 스크럼 ]] |
 | 🐛 이슈 관리 | [[Issue-Tracking]] |
 | 💡 기술 결정 | [[Technical-Decisions]] |
 | 🔄 회고 | [[Retrospective]] |
