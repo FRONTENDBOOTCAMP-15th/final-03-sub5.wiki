@@ -1,10 +1,11 @@
 # 🏃‍♂️ Sub.5 프로젝트
 
-> **러닝 목표 관리 플랫폼** - 나만의 페이스로 성장하는 러닝 여정   
+> **러닝 목표 관리 플랫폼** - 나만의 페이스로 성장하는 러닝 여정  
 > 2026.01.13 ~ 2026.02.13 (4주) | Team 3 Final Project
 
-[![Deployment](https://img.shields.io/badge/Deployment-Live-success)](https://running8-crew8.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/FRONTENDBOOTCAMP-15th/final-03-sub5)
+[![Deployment](https://img.shields.io/badge/🌐_Deployment-Live-6BCF7F?style=for-the-badge)](https://running8-crew8.vercel.app/)
+[![GitHub](https://img.shields.io/badge/💻_GitHub-Repository-A29BFE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FRONTENDBOOTCAMP-15th/final-03-sub5)
+[![Status](https://img.shields.io/badge/📊_Status-70%25_Complete-F9CA24?style=for-the-badge)](https://running8-crew8.vercel.app/)
 
 ---
 
@@ -17,11 +18,13 @@
 - [[Week 4 Development|4주차: 기능 구현]]
 
 ---
-
 ## 📅 데일리 스크럼 달력
 
-<details>
-<summary>📆 2026년 1월 (클릭하여 펼치기)</summary>
+<table>
+<tr>
+<td width="50%">
+
+### 📆 2026년 1월
 
 | 월 | 화 | 수 | 목 | 금 | 토 | 일 |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
@@ -31,10 +34,11 @@
 | 19 | [20](Week-2-Design#2026-01-20) | [21](Week-2-Design#2026-01-21) | [22](Week-2-Design#2026-01-22) | [23](Week-2-Design#2026-01-23) | 24 | 25 |
 | [26](Week-3-Markup#2026-01-26) | [27](Week-3-Markup#2026-01-27) | [28](Week-3-Markup#2026-01-28) | [29](Week-3-Markup#2026-01-29) | [30](Week-3-Markup#2026-01-30) | 31 |    |
 
-</details>
+**1월 마크업 / UI  마무리 완료** 
+</td>
+<td width="50%">
 
-<details>
-<summary>📆 2026년 2월 (클릭하여 펼치기)</summary>
+### 📆 2026년 2월
 
 | 월 | 화 | 수 | 목 | 금 | 토 | 일 |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
@@ -46,12 +50,13 @@
 
 **2월 13일: 수료식 겸 최종 발표** 🎓
 
-</details>
+</td>
 
-파란색 날짜를 클릭하면 해당 날짜의 스크럼 내용을 볼 수 있습니다.
+</tr>
+
+</table>
 
 ---
-
 
 ## 개발 현황
 
@@ -85,19 +90,18 @@
 
 ---
 
-##  기술 스택
+## 🛠️ 기술 스택
 
 ### Frontend
-![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript)
-![Tailwind](https://img.shields.io/badge/Tailwind-4.0-38bdf8?logo=tailwindcss)
-![Zustand](https://img.shields.io/badge/Zustand-State-orange)
+![Next.js](https://img.shields.io/badge/Next.js-15-FF6B6B?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-4ECDC4?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-4.0-45B7D1?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-State-F9CA24?style=for-the-badge)
 
 ### Backend & Tools
-![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-green?logo=mongodb)
-![Vercel](https://img.shields.io/badge/Vercel-Deploy-black?logo=vercel)
-![Bruno](https://img.shields.io/badge/Bruno-API-purple)
-
+![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-6BCF7F?style=for-the-badge&logo=mongodb&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-Deploy-A29BFE?style=for-the-badge&logo=vercel&logoColor=white)
+![Bruno](https://img.shields.io/badge/Bruno-API-FD79A8?style=for-the-badge)
 
 ---
 
