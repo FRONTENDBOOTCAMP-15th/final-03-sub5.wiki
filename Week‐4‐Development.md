@@ -209,9 +209,3 @@ MonthlyStats에 recentPace 필드 추가
 - 최종 발표 (2/13)
 
 ---
-
-## Related Pages
-- [[Week-3-Markup|← Week 3]]
-- [[Daily-Scrum|← 목록]]
-- [[Issue-Tracking|이슈 관리]]
-- [[Retrospective|회고]]
