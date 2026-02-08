@@ -119,17 +119,7 @@
 ![Vercel](https://img.shields.io/badge/Vercel-Deploy-black?logo=vercel)
 ![Bruno](https://img.shields.io/badge/Bruno-API-purple)
 
----
 
-## 📈 프로젝트 통계
-
-- **총 커밋**: 247개
-- **PR 수**: 67개
-- **해결한 이슈**: 15건
-- **코드 라인**: ~5,000 lines
-- **배포 횟수**: 2회
-
----
 
 ## 🎤 수료식 겸 최종 발표
 
