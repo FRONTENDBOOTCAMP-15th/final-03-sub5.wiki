@@ -1,78 +1,23 @@
-Welcome to the final-03-sub5 wiki!
+# 🏃‍♂️ Sub.5 프로젝트 Wiki
 
-## 로그인 함수 
-```
-// ===== 로그인 =====
-export async function login(
-  email: string,
-  password: string,
-  _id: string,
-): Promise<UserInfoRes | ErrorRes> {
-  try {
-    const res = await fetch(`${API_URL}/users/login`, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Client-Id": CLIENT_ID,
-      },
-      body: JSON.stringify({
-        email: email,
-        password: password,
-      }),
-    });
+> **러닝 커뮤니티 플랫폼** | Team 3 Final Project  
+> 2026.01.13 ~ 2026.02.13 (4주)
 
-    return await res.json();
-  } catch {
-    return { ok: 0, message: "일시적인 네트워크 문제가 발생했습니다." };
-  }
-}
-  //TODO 로그인 체크 함수
-  const [accessToken, setAccessToken] = useState("");
-  const [user, setUser] = useState<User | null>(null); 
+---
 
-  // 로그인 → 토큰 확보
-  useEffect(() => {
-    (async () => {
-      const res = await login("", "", "");
-      if (res.ok === 1 && res.item.token) {
-        setAccessToken(res.item.token.accessToken);
-      }
-    })();
-  }, []);
-  // if (accessToken){}
-```
+## 📌 Quick Links
 
-## 타입 정의
-```
+| 카테고리 | 링크 |
+|---------|------|
+| 📊 프로젝트 개요 | [[Project-Overview]] |
+| 🎯 스프린트 계획 | [[Sprint-Planning]] |
+| 📅 Daily Scrum | [[Daily-Scrum]] |
+| 🐛 이슈 관리 | [[Issue-Tracking]] |
+| 💡 기술 결정 | [[Technical-Decisions]] |
+| 🔄 회고 | [[Retrospective]] |
 
-export interface FileUploadRes {
-  ok: 1;
-  item: {
-    name: string;
-    path: string;
-  }[];
-}
+---
 
-export interface User {
-  _id: number;
-  email: string;
-  name: string;
-  phone: string;
-  image?: string;
-  token?: {
-    accessToken: string;
-    refreshToken: string;
-  };
-}
+## 📊 프로젝트 현황
 
-export interface UserInfoRes {
-  ok: 1;
-  item: User;
-}
-
-export interface ErrorRes {
-  ok: 0;
-  message: string;
-}
-
-```
+### 🔥 Sprint Progress
