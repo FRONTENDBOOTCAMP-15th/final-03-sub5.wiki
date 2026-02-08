@@ -1,6 +1,6 @@
 # 🏃‍♂️ Sub.5 프로젝트
 
-> **러닝 목표 관리 플랫폼** - 나만의 페이스로 성장하는 러닝 여정 
+> **러닝 목표 관리 플랫폼** - 나만의 페이스로 성장하는 러닝 여정   
 > 2026.01.13 ~ 2026.02.13 (4주) | Team 3 Final Project
 
 [![Deployment](https://img.shields.io/badge/Deployment-Live-success)](https://running8-crew8.vercel.app/)
