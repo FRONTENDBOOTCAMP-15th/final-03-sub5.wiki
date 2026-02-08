@@ -45,7 +45,7 @@ Week 4: ██████████████░░░░░░  70% (기�
 | 💻 PL | 방명규 | 날씨, 헤더/네비바 | [@mkba6thid](https://github.com/mkba6thid) |
 | 📝 서기 | 유홍상 | 로그인, 회원가입, 홈 | [@yuhong4163](https://github.com/yuhong4163) |
 | 🎨 디자인 | 오지아 | 프로필, 게시판 | [@jia_oh](https://github.com/jia_oh) |
-| 💻 개발 | 류혜진 | 목표 설정 시스템 | [@gaeul0731](https://github.com/gaeul0731) |
+| 💻 개발 | 류혜진 | 목표 설정 시스템 | [@HyeJin003](https://github.com/HyeJin003) |
 
 ---
 
