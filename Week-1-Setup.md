@@ -148,7 +148,3 @@ src/
 - API 명세서 작성
 
 ---
-
-## Related Pages
-- [[Daily-Scrum]]
-- [[Week-2-Design]]
