@@ -42,7 +42,7 @@ Week 4: ██████████████░░░░░░  70% (기�
 | 역할 | 이름 | 담당 영역 | GitHub |
 |------|------|-----------|--------|
 | 🎨 PM | 박한섭 | 기록 관리, 통합 | [@LionSeopBong](https://github.com/LionSeopBong) |
-| 💻 PL | 방명규 | 날씨, 헤더/네비바 | [@mkba6thid](https://github.com/mkba6thid) |
+| 💻 PL | 방명규 | 날씨, 헤더/네비바 | [@matthewb2](https://github.com/matthewb2) |
 | 📝 서기 | 유홍상 | 로그인, 회원가입, 홈 | [@yuhong4163](https://github.com/yuhong4163) |
 | 🎨 디자인 | 오지아 | 프로필, 게시판 | [@jia_oh](https://github.com/jia_oh) |
 | 💻 개발 | 류혜진 | 목표 설정 시스템 | [@HyeJin003](https://github.com/HyeJin003) |
