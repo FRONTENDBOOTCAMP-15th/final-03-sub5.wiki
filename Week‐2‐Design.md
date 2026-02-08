@@ -127,8 +127,3 @@
 - MongoDB 연결
 
 ---
-
-## Related Pages
-- [[Week-1-Setup|← Week 1]]
-- [[Daily-Scrum|← 목록]]
-- [[Week-3-Markup|Week 3 →]]
