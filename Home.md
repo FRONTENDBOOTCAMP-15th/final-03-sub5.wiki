@@ -1,6 +1,6 @@
 # 🏃‍♂️ Sub.5 프로젝트
 
-> **Sub.5**는 러닝을 시작하는 사람들을 위한 ** - 5분대 페이스로 함께 달리는 즐거움  
+> **Sub.5**는 러닝을 시작하는 사람들을 위한 - 5분대 페이스로 함께 달리는 즐거움  
 > 2026.01.13 ~ 2026.02.13 (4주) | Team 3 Final Project
 
 [![Deployment](https://img.shields.io/badge/Deployment-Live-success)](https://running8-crew8.vercel.app/)
