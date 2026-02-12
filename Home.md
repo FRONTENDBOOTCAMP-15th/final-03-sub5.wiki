@@ -9,15 +9,6 @@
 
 ---
 
-##  빠른 링크
-
-- [[Daily-Scrum|📅 데일리 스크럼]]
-- [[Week 1 Setup, Design |1주차: 프로젝트 설정 및 디자인]]
-- [[Week 2 Markup |2주차: 기본 마크업]]
-- [[Week 3 Development |3주차: 기능구현]]
-- [[Week 4 Development, Debuging |4주차: 기능 구현 및 디버깅]]
-
----
 ## 📅 데일리 스크럼 달력
 
 <table>
